@@ -103,7 +103,7 @@ def deliver_waiting():
     global lamport
     while True:
         for message in waiting:
-            if True:
+            if all(delivered[n] >= count for n, count in message["seen"].items()):
                 break
         else:
             return

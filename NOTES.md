@@ -1,6 +1,6 @@
 # Notes
 
-Team: Alisher, PARTNER NAME
+Team: Alisher
 
 **How to run my image:** `docker pull ghcr.io/YOUR-NAME/cdc-lab2:COMMIT_SHA`, then `IMAGE=ghcr.io/YOUR-NAME/cdc-lab2:COMMIT_SHA docker compose up`.
 The nodes listen on localhost ports 8001, 8002 and 8003.
